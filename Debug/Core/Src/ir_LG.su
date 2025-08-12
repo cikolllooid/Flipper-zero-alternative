@@ -1,0 +1,2 @@
+../Core/Src/ir_LG.c:23:9:decodeLG	32	static
+../Core/Src/ir_LG.c:57:6:sendLG	24	static

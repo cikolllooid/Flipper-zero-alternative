@@ -1,0 +1,6 @@
+../Core/Src/WiFi.c:13:6:displaySpamMenu	16	static
+../Core/Src/WiFi.c:34:6:displayScanMenu	56	static
+../Core/Src/WiFi.c:104:6:displaydeauth	16	static
+../Core/Src/WiFi.c:145:6:displayTimer	56	static
+../Core/Src/WiFi.c:205:6:displaySelectAPS	40	static
+../Core/Src/WiFi.c:238:6:processButtonsWIFIMenu	16	static

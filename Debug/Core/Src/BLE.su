@@ -1,0 +1,5 @@
+../Core/Src/BLE.c:17:6:processFileREADMenuBLE	16	static
+../Core/Src/BLE.c:60:6:displayTimerBLE	56	static
+../Core/Src/BLE.c:119:6:execute_script_ble	776	static
+../Core/Src/BLE.c:158:6:displayBleMenu	8	static
+../Core/Src/BLE.c:176:6:processBLEMenu	16	static

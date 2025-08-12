@@ -1,0 +1,11 @@
+../Core/Src/IRfile.c:14:6:files_read	104	static
+../Core/Src/IRfile.c:54:15:getProtocolFromString	16	static
+../Core/Src/IRfile.c:97:6:readFileAndParseData	760	static
+../Core/Src/IRfile.c:162:5:getNextAvailableFileIndex	88	static
+../Core/Src/IRfile.c:185:6:processFileREADMenu	16	static
+../Core/Src/IRfile.c:233:6:saveToFile	896	static
+../Core/Src/IRfile.c:280:6:processButtonsIRFILE	24	static
+../Core/Src/IRfile.c:333:6:IRRead	8	static
+../Core/Src/IRfile.c:380:6:IRTrans	16	static
+../Core/Src/IRfile.c:484:6:processIRMEnu	16	static
+../Core/Src/IRfile.c:539:6:displayIRSAVEFILEMenu	40	static

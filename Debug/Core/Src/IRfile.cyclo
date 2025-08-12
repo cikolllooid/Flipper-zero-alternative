@@ -1,0 +1,11 @@
+../Core/Src/IRfile.c:14:6:files_read	6
+../Core/Src/IRfile.c:54:15:getProtocolFromString	17
+../Core/Src/IRfile.c:97:6:readFileAndParseData	14
+../Core/Src/IRfile.c:162:5:getNextAvailableFileIndex	2
+../Core/Src/IRfile.c:185:6:processFileREADMenu	7
+../Core/Src/IRfile.c:233:6:saveToFile	4
+../Core/Src/IRfile.c:280:6:processButtonsIRFILE	9
+../Core/Src/IRfile.c:333:6:IRRead	8
+../Core/Src/IRfile.c:380:6:IRTrans	22
+../Core/Src/IRfile.c:484:6:processIRMEnu	10
+../Core/Src/IRfile.c:539:6:displayIRSAVEFILEMenu	6

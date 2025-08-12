@@ -1,0 +1,6 @@
+../Core/Src/USB.c:13:6:processFileREADMenuUSB	7
+../Core/Src/USB.c:56:9:get_modifier_flag	5
+../Core/Src/USB.c:67:6:parse_and_execute	14
+../Core/Src/USB.c:113:6:execute_script	12
+../Core/Src/USB.c:176:6:displayUSBMenu	6
+../Core/Src/USB.c:206:6:processUSBMEnu	8

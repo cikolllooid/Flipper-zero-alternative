@@ -1,0 +1,10 @@
+../Core/Src/IRremote.c:7:6:HAL_TIM_PeriodElapsedCallback	24	static
+../Core/Src/IRremote.c:75:5:MATCH	16	static
+../Core/Src/IRremote.c:80:5:MATCH_MARK	16	static
+../Core/Src/IRremote.c:85:5:MATCH_SPACE	16	static
+../Core/Src/IRremote.c:92:9:my_decode	16	static
+../Core/Src/IRremote.c:157:6:my_enableIRIn	32	static
+../Core/Src/IRremote.c:185:9:my_isIdle	4	static
+../Core/Src/IRremote.c:190:6:my_resume	4	static
+../Core/Src/IRremote.c:196:5:compare	24	static
+../Core/Src/IRremote.c:206:9:decodeHash	24	static

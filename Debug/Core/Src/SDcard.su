@@ -1,0 +1,10 @@
+../Core/Src/SDcard.c:9:6:myprintf	16	static
+../Core/Src/SDcard.c:20:9:format_fileSystem	24	static
+../Core/Src/SDcard.c:35:9:check_and_mount_filesystem	16	static
+../Core/Src/SDcard.c:55:6:sd_cs_low	8	static
+../Core/Src/SDcard.c:59:6:sd_cs_high	8	static
+../Core/Src/SDcard.c:63:9:mount_fileSystem	120	static
+../Core/Src/SDcard.c:104:9:unmount_fileSystem	16	static
+../Core/Src/SDcard.c:130:5:getNextAvailableFileIndexH	88	static
+../Core/Src/SDcard.c:152:6:saveToFileH	736	static
+../Core/Src/SDcard.c:184:9:process_data	24	static

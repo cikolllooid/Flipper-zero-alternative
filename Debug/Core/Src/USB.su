@@ -1,0 +1,6 @@
+../Core/Src/USB.c:13:6:processFileREADMenuUSB	16	static
+../Core/Src/USB.c:56:9:get_modifier_flag	16	static
+../Core/Src/USB.c:67:6:parse_and_execute	696	static
+../Core/Src/USB.c:113:6:execute_script	2192	static
+../Core/Src/USB.c:176:6:displayUSBMenu	8	static
+../Core/Src/USB.c:206:6:processUSBMEnu	16	static

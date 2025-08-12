@@ -1,0 +1,7 @@
+../Core/Src/keyboardik.c:7:6:send_key	16	static
+../Core/Src/keyboardik.c:17:6:hold_key	24	static
+../Core/Src/keyboardik.c:23:6:release_key	8	static
+../Core/Src/keyboardik.c:29:6:send_key_with_modifier	16	static
+../Core/Src/keyboardik.c:41:6:send_command	32	static
+../Core/Src/keyboardik.c:54:19:get_hid_code	32	static
+../Core/Src/keyboardik.c:109:6:open_cmd	8	static
