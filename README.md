@@ -17,13 +17,15 @@
 
 ## 📦 Список компонентов
 
-| Компонент                     | Кол-во | Примерная цена | Где купить |
-|--------------------------------|--------|----------------|------------|
-| ESP32 DevKit                   | 1      | 100 лей        | [AliExpress](https://sl.aliexpress.ru/p?key=p83m3Ih) *(можно найти дешевле)* |
-| OLED-дисплей                   | 1      | 20 лей         | [AliExpress](https://sl.aliexpress.ru/p?key=0a3m3Av) |
-| MicroSD-модуль                 | 1      | 4 лея          | [AliExpress](https://sl.aliexpress.ru/p?key=ip3m3wO) |
-| STM32                          | 1      | 50 лей         | [AliExpress](https://sl.aliexpress.ru/p?key=Ov3m3Lj) |
-| IR-приёмник + передатчик       | 1 компл.| 10 лей         | [AliExpress](https://sl.aliexpress.ru/p?key=kv3m3mD) |
+| Компонент               | Кол-во  | Примерная цена | Где купить |
+|--------------------------|---------|----------------|------------|
+| ESP32 DevKit             | 1       | 100 лей        | [AliExpress](https://sl.aliexpress.ru/p?key=p83m3Ih) *(можно найти дешевле)* |
+| OLED-дисплей             | 1       | 20 лей         | [AliExpress](https://sl.aliexpress.ru/p?key=0a3m3Av) |
+| MicroSD-модуль           | 1       | 4 лея          | [AliExpress](https://sl.aliexpress.ru/p?key=ip3m3wO) |
+| STM32                    | 1       | 50 лей         | [AliExpress](https://sl.aliexpress.ru/p?key=Ov3m3Lj) |
+| IR-приёмник + передатчик | 1 компл.| 10 лей         | [AliExpress](https://sl.aliexpress.ru/p?key=kv3m3mD) |
+| ST-Link V2               | 1       | 23 лея         | [AliExpress](https://sl.aliexpress.ru/p?key=fpVm3H5) |
+| Breadboard               | 2       | 8 лей/шт       | [AliExpress](https://sl.aliexpress.ru/p?key=qaVm3Mq) |
 
 ---
 
